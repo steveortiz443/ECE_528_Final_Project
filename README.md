@@ -1,10 +1,9 @@
-# ECE_528_Final_Project
 # ECE 528/L - Robotics and Embedded Systems with Lab
 **CSU Northridge**
 
 **Department of Electrical and Computer Engineering**
 
-## Final Project: Bluetooth Tilt Controls
+## ECE_528_Final_Project: Bluetooth Tilt Controls
 **Author:** Steve Ortiz
 
 The Bluetooth Tilt Controls project interfaces with the following:
