@@ -94,12 +94,8 @@ The following checks were laid out for the robot itself:
 - Tilting slows the inside wheel, and returning to center restores equal PWM.
 - Disabling the accelerometer stream while driving stops the robot, and a fresh Up press is needed to move again.
 
-## 5. Project Demonstration (Video Links)
 
-- [Bluetooth Tilt Controls Demo](ADD_YOUTUBE_LINK_HERE) - Shows the neutral angle being set, followed by the robot driving straight, turning left and right, and stopping.
-
-
-## 7. References
+## 5. References
 
 1. ece528_u08a_final_announcements_1.pdf
 2. MSP432P4xx SimpleLink Microcontrollers Technical Reference Manual
